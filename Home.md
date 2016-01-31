@@ -28,5 +28,18 @@ SCRUM
 
 ### Calendario de actividades:
 
+Febrero 1-7:
+
+Febrero 8-14:
+
+Febrero 15-21:
+
+Febrero 22-28:
+
+Febrero 27 - Marzo 6:
+
+Marzo 7-13:
+
+Marzo: 14-20:
 
 
