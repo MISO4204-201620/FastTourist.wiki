@@ -17,3 +17,16 @@ Con experiencia en: Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, 
 Rol:
 Responsabilidades:
 ### * Carlos Saavedra
+
+
+Familia de Productos:
+
+
+
+Metodología de desarrollo:
+
+
+Calendario de actividades:
+
+
+
