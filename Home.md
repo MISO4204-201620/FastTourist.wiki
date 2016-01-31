@@ -17,7 +17,7 @@ Con experiencia en: Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, 
 Rol:
 Responsabilidades:
 ### * Carlos Saavedra
-
+Profesional en ingeniería electrónica en la Escuela Colombiana de Ingeniería “Julio Garavito”. Terminé mis estudios en 2007 y he tomado cursos de desarrollo de software, dado que es el campo en el que me desempeño actualmente. Idéntica S.A. es la empresa en la trabajo en estos momentos y soy uno de los ingenieros que cumplen con el rol de gerente de proyectos en las soluciones que desarrollamos. 
 
 ### Familia de Productos:
 
