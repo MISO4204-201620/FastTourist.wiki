@@ -24,7 +24,7 @@ Profesional en ingeniería electrónica en la Escuela Colombiana de Ingeniería 
 
 
 ### Metodología de desarrollo:
-
+SCRUM
 
 ### Calendario de actividades:
 
