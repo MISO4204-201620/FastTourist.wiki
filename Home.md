@@ -23,10 +23,10 @@ Responsabilidades:
 
 
 
-Metodología de desarrollo:
+### Metodología de desarrollo:
 
 
-Calendario de actividades:
+### Calendario de actividades:
 
 
 
