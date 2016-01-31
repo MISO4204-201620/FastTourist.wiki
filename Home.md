@@ -12,5 +12,8 @@ Biografía: Estudiante de Ingeniería de Sistemas de la Universidad de los Andes
 Rol:
 Responsabilidades:
 ### * Adriana Osorio
+Biografía: Ingeniera electrónica con experiencia laboral en planeación y ejecución de proyectos de ingeniería del software. Actualmente me desempeño como Desarrolladora en Indra, participando en el proyecto de apoyo a Tigo, desempeñando labores de análisis, implementación y paso a producción de la solución de los Bugs reportados en producción.
+Con experiencia en: Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, Django, jQuery.
+Rol:
+Responsabilidades:
 ### * Carlos Saavedra
-
