@@ -8,7 +8,9 @@ Biografia: Ingeniero de sistemas recién graduado, actualmente trabajando en la 
 Rol:
 Responsabilidades:
 ### * Diego Farfan 
+Biografía: Estudiante de Ingeniería de Sistemas de la Universidad de los Andes actualmente en octavo semestre. Conocimiento de lenguaje Java, Objective-C, Html y Javascript básico. Manejo de bases de datos en SQL Developer.
+Rol:
+Responsabilidades:
 ### * Adriana Osorio
 ### * Carlos Saavedra
-
 
