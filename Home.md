@@ -3,11 +3,12 @@
 ## Nombre del Grupo: FastFactory
 
 ### Integrantes:
-
+![](http://thumbs.subefotos.com/2e1380e159d01a63528e9b43f93a3edcx.jpg)
+***
 ### * Nicolas Jimenez
 Biografia: Ingeniero de sistemas recién graduado, actualmente trabajando en la empresa de desarrollo de software Hitss Colombia como analista de desarrollo en el área de portales y aplicaciones Windows en la parte de Front End. Entre las tecnologías que más he manejado están las respectivas a .net y Microsoft tales como: Visual Studio, Sharepoint, TFS, .net Framework, entre otras. Manejo diferentes gestores de bases de datos y lenguajes de segunda y tercera generación, además algo de experiencia en el análisis de requerimientos y construcción de casos de uso.
-`<br>`Rol: **Líder del desarrollo de productos**
-Responsabilidades:
+<br><b>Rol:</b> <i>Líder del desarrollo de productos</i>
+<br><b>Responsabilidades:</b>
 ### * Diego Farfan 
 Biografía: Estudiante de Ingeniería de Sistemas de la Universidad de los Andes actualmente en octavo semestre. Conocimiento de lenguaje Java, Objective-C, Html y Javascript básico. Manejo de bases de datos en SQL Developer.
 Rol:
@@ -42,5 +43,3 @@ Febrero 27 - Marzo 6:
 Marzo 7-13:
 
 Marzo: 14-20:
-
-
