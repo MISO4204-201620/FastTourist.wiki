@@ -1,7 +1,7 @@
 # Bienvenido a la wiki de FastTourist!
 
-## Nombre del Grupo: FastFactory
-## Nombre del Proyecto: FastTourist
+### Nombre del Grupo: FastFactory
+### Nombre del Proyecto: FastTourist
 
 ### Integrantes:
 ![](http://thumbs.subefotos.com/2e1380e159d01a63528e9b43f93a3edcx.jpg)
