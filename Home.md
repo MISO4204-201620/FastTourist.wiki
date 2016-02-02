@@ -39,10 +39,10 @@ Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Jboss, etc.
 
 ***
 ### Familia de Productos:
-**Familia de Market Place de Turismo Ecológico:**
-* Producto 1. Market Place básico
-* Producto 2. Market Place avanzado
-* Producto 3. Market Place Personalizado
+**La familia de productos, de nuestra linea FastTourist es:**
+* Producto 1. FastTourist Single
+* Producto 2. FastTourist Rank
+* Producto 3. FastTourist Record
 
 ***
 ### Metodología de desarrollo:
