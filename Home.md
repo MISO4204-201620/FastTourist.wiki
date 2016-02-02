@@ -41,7 +41,7 @@ Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Jboss, etc.
 ### Familia de Productos:
 **La familia de productos, de nuestra linea FastTourist es:**
 
-**Producto 1. FastTourist Single **
+**Producto 1. FastTourist Single**
 Esta es la versión liviana de  FastTourist Single, cuenta con todas las funcionalidades que permiten a los proveedores publicar los diversos servicios de turismo y a los clientes adquirir los servicios. Ademas genera reportes de utilidad para nuestros proveedores.
 
 **Producto 2. FastTourist Rank**
