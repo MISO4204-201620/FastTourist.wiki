@@ -24,8 +24,8 @@ Responsabilidades:
 ![Adriana Osorio](http://thumbs.subefotos.com/7b71b9f652345eb68f527aa9d6b7efbeo.jpg)
 
 <br><b>Biografía:</b> Ingeniera Electrónica de la Universidad Nacional de Colombia, sede Manizales, con 5 años de experiencia laboral en planeación y ejecución de proyectos de ingeniería del software. 
-Actualmente me desempeño como Desarrolladora Senior de aplicaciones web haciendo uso de las siguientes tecnologías:
-Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, Django, jQuery.
+Actualmente me desempeño como Desarrolladora Senior de aplicaciones web haciendo uso de tecnologías:
+Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Jboss, etc.
 <br><b>Rol:</b> <i>Líder del grupo</i>
 <br><b>Responsabilidades:</b> Liderar el equipo y asegurar la participación de todos los integrantes del grupo en las actividades asignadas, verificando el cumplimiento del trabajo de cada integrante. Promover y planear las reuniones del equipo para cumplir con los objetivos. Ser un facilitador entre las dudas e inquietudes del equipo y el profesor. 
 ***
