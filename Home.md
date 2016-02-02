@@ -16,8 +16,8 @@ Responsabilidades:
 ### * Adriana Osorio
 Biografía: Ingeniera electrónica con experiencia laboral en planeación y ejecución de proyectos de ingeniería del software. Actualmente me desempeño como Desarrolladora en Indra, participando en el proyecto de apoyo a Tigo, desempeñando labores de análisis, implementación y paso a producción de la solución de los Bugs reportados en producción.
 Con experiencia en: Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, Django, jQuery.
-Rol:
-Responsabilidades:
+<br><b>Rol:</b> <i>Líder del grupo</i>
+<br><b>Responsabilidades:</b> Liderar el equipo y asegurar la participación de todos los integrantes del grupo en las actividades asignadas, verificando el cumplimiento del trabajo de cada integrante. Promover y planear las reuniones del equipo para cumplir con los objetivos. Ser un facilitador entre las dudas e inquietudes del equipo y el profesor. 
 
 ### * Carlos Saavedra
 ![](http://thumbs.subefotos.com/bc299200fa59f4acb4022ae12e60b3d9o.jpg)
