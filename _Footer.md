@@ -1,3 +1,1 @@
-Universidad de los Andes
-MISO
-2016
+Universidad de los Andes - MISO - 2016
