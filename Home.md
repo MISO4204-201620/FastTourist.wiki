@@ -18,8 +18,9 @@ Biografía: Ingeniera electrónica con experiencia laboral en planeación y ejec
 Con experiencia en: Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, Django, jQuery.
 Rol:
 Responsabilidades:
-![](http://thumbs.subefotos.com/bc299200fa59f4acb4022ae12e60b3d9o.jpg)
+
 ### * Carlos Saavedra
+![](http://thumbs.subefotos.com/bc299200fa59f4acb4022ae12e60b3d9o.jpg)
 Profesional en ingeniería electrónica en la Escuela Colombiana de Ingeniería “Julio Garavito”. Terminé mis estudios en 2007 y he tomado cursos de desarrollo de software, dado que es el campo en el que me desempeño actualmente. Idéntica S.A. es la empresa en la trabajo en estos momentos y soy uno de los ingenieros que cumplen con el rol de gerente de proyectos en las soluciones que desarrollamos. 
 
 ### Familia de Productos:
@@ -36,9 +37,9 @@ Febrero 1-7:
 * Diseño de clases.
 
 Febrero 8-14: 
-* 1. Módulo de clientes: login y registro.
-* 1. Módulo de proveedores: administración.
-* 1. Módulo de administradores: administración.
+* Módulo de clientes: login y registro.
+* Módulo de proveedores: administración.
+* Módulo de administradores: administración.
 
 Febrero 15-21:
 * Módulo de clientes: servicios.
