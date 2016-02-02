@@ -15,6 +15,8 @@ Rol:
 Responsabilidades:
 ### * Adriana Osorio
 
+![Adriana Osorio](http://thumbs.subefotos.com/7b71b9f652345eb68f527aa9d6b7efbeo.jpg)
+
 <br><b>Biografía:</b> Ingeniera electrónica con experiencia laboral en planeación y ejecución de proyectos de ingeniería del software. Actualmente me desempeño como Desarrolladora en Indra, participando en el proyecto de apoyo a Tigo, desempeñando labores de análisis, implementación y paso a producción de la solución de los Bugs reportados en producción.
 Con experiencia en: Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, Django, jQuery.
 <br><b>Rol:</b> <i>Líder del grupo</i>
