@@ -30,16 +30,28 @@ SCRUM
 
 ### Calendario de actividades:
 
-Febrero 1-7:
+Febrero 1-7: 
+Definición de modelo de datos (entidad-relación). 
+Diseño de clases.
 
-Febrero 8-14:
+Febrero 8-14: 
+Módulo de clientes: login y registro.
+Módulo de proveedores: administración.
+Módulo de administradores: administración.
 
 Febrero 15-21:
+Módulo de clientes: servicios.
+Módulo de proveedores: transacciones.
+Módulo de administradores: administración.
 
 Febrero 22-28:
+Módulo de clientes: transacciones.
+Módulo de proveedores: administración.
+Módulo de administradores: transacciones.
 
 Febrero 27 - Marzo 6:
+Módulo de clientes: transacciones.
+Módulo de proveedores: comentarios.
 
 Marzo 7-13:
-
-Marzo: 14-20:
+Pruebas de integración.
