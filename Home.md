@@ -14,6 +14,8 @@
 Rol:
 Responsabilidades:
 ### * Adriana Osorio
+
+![Foto Adriana Marcela](https://blu184.mail.live.com/att/GetAttachment.aspx?tnail=0&messageId=b3acc49e-1dda-11e0-8862-00215ad80bea&Aux=2144%7c0%7c8CD7FFE9A150EC0%7c%7c0%7c1%7c0%7c0%7c14%7c5%2c53%7c0%7cpinkasso_castro89%40hotmail.com&cid=6b985776beeac140&maxwidth=220&maxheight=160&size=Att)
 <br><b>Biografía:</b> Ingeniera electrónica con experiencia laboral en planeación y ejecución de proyectos de ingeniería del software. Actualmente me desempeño como Desarrolladora en Indra, participando en el proyecto de apoyo a Tigo, desempeñando labores de análisis, implementación y paso a producción de la solución de los Bugs reportados en producción.
 Con experiencia en: Java, HTML, JSF, RichFaces, Hibernate, EJB, Oracle, Python, Django, jQuery.
 <br><b>Rol:</b> <i>Líder del grupo</i>
