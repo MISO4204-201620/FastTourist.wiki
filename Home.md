@@ -1,4 +1,4 @@
-![](http://s2.subirimagenes.com/imagen/previo/thump_95147211primarylogoontransp.png)
+![](http://oi66.tinypic.com/15wyydv.jpg)
 # Bienvenido a la wiki de FastTourist!
 
 ### Nombre del Grupo: FastFactory
