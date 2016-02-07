@@ -1,5 +1,6 @@
-![Logo](https://www.logaster.com.es/logotype/data/WRTblumXmgGTijQX8GhuDBbg4BJtYSoQ/png/1024/1/)# Bienvenido a la wiki de FastTourist!
-![](http://www.logaster.com.es/logotype/shared/WRTblumXmgGTijQX8GhuDBbg4BJtYSoQ/1/)
+![](http://s2.subirimagenes.com/imagen/previo/thump_95147211primarylogoontransp.png)
+# Bienvenido a la wiki de FastTourist!
+
 ### Nombre del Grupo: FastFactory
 ### Nombre del Proyecto: FastTourist
 
