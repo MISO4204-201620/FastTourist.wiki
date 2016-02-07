@@ -1,5 +1,6 @@
-![](http://oi66.tinypic.com/15wyydv.jpg)
+
 # Bienvenido a la wiki de FastTourist!
+![](http://oi66.tinypic.com/15wyydv.jpg)
 
 ### Nombre del Grupo: FastFactory
 ### Nombre del Proyecto: FastTourist
