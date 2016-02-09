@@ -60,7 +60,7 @@ SCRUM
 
 ***
 ### Diagrama de clases:
-![Diagrama de clases del proyecto](http://subefotos.com/ver/?c6bfd4f1c9864af879fc824b29ccd467o.png)
+![Diagrama de clases](http://subefotos.com/ver/?c6bfd4f1c9864af879fc824b29ccd467o.png)
 
 ***
 ### Calendario de actividades:
