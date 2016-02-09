@@ -16,6 +16,8 @@
 ***
 
 ### * Diego Farfan 
+![] (http://thumbs.subefotos.com/5265ce8beab7c82267859e958c1d51bfo.jpg)
+
 <br><b>Biografía:</b> Estudiante de Ingeniería de Sistemas de la Universidad de los Andes actualmente en octavo semestre. Conocimiento de lenguaje Java, Objective-C, Html y Javascript básico. Manejo de bases de datos en SQL Developer.
 Rol:
 Responsabilidades:
