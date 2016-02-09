@@ -63,6 +63,10 @@ SCRUM
 ![Diagrama de clases](http://thumbs.subefotos.com/c6bfd4f1c9864af879fc824b29ccd467o.jpg)
 <br>[Diagrama de clases del proyecto](http://subefotos.com/ver/?c6bfd4f1c9864af879fc824b29ccd467o.png)
 
+### Diagrama de casos de uso:
+![Diagrama de casos de uso](http://thumbs.subefotos.com/1ea3b9300c2b7a50434d0d0748e3a2b5o.jpg)
+<br>[Diagrama de casos de uso](http://thumbs.subefotos.com/1ea3b9300c2b7a50434d0d0748e3a2b5o.jpg)
+
 ***
 ### Calendario de actividades:
 
