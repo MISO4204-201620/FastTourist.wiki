@@ -1,11 +1,20 @@
 # **Sección de entregables.**
 
+### Diagrama de clases:
+![Diagrama de clases](http://thumbs.subefotos.com/c6bfd4f1c9864af879fc824b29ccd467o.jpg)
+<br>[Diagrama de clases del proyecto](http://subefotos.com/ver/?c6bfd4f1c9864af879fc824b29ccd467o.png)
+
+### Diagrama de casos de uso:
+![Diagrama de casos de uso](http://thumbs.subefotos.com/f50add2fdaf531fb2134eff613715e43o.jpg)
+<br>[Diagrama de casos de uso](http://thumbs.subefotos.com/f50add2fdaf531fb2134eff613715e43o.jpg)
 ###Diagrama de componentes
 <br>
  ![Diagrama de componentes](http://thumbs.subefotos.com/6ff073df422cb849d760928d44cae2b6o.jpg)
 [Diagrama de componentes](http://thumbs.subefotos.com/6ff073df422cb849d760928d44cae2b6o.jpg)
 
+<br>
 ###Diagrama de despliegue
 <br>
 ![Diagrama de despliegue](http://thumbs.subefotos.com/5054520d0fa8d9c5547cf8e22bdd770eo.jpg)
 [Diagrama de despliegue](http://thumbs.subefotos.com/5054520d0fa8d9c5547cf8e22bdd770eo.jpg)
+
