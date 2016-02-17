@@ -59,15 +59,6 @@ Este producto cuenta con pagina de inicio personalizada, mostrando por defecto l
 SCRUM
 
 ***
-### Diagrama de clases:
-![Diagrama de clases](http://thumbs.subefotos.com/c6bfd4f1c9864af879fc824b29ccd467o.jpg)
-<br>[Diagrama de clases del proyecto](http://subefotos.com/ver/?c6bfd4f1c9864af879fc824b29ccd467o.png)
-
-### Diagrama de casos de uso:
-![Diagrama de casos de uso](http://thumbs.subefotos.com/f50add2fdaf531fb2134eff613715e43o.jpg)
-<br>[Diagrama de casos de uso](http://thumbs.subefotos.com/f50add2fdaf531fb2134eff613715e43o.jpg)
-
-***
 ### Calendario de actividades:
 
 ### Febrero 1-7: 
