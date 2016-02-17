@@ -1,4 +1,4 @@
-# **Esta es la sección de entregables.**
+# **Sección de entregables.**
 
 ###Diagrama de componentes
 <br>
