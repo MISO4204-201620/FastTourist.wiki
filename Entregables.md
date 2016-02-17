@@ -18,3 +18,6 @@
 ![Diagrama de despliegue](http://thumbs.subefotos.com/5054520d0fa8d9c5547cf8e22bdd770eo.jpg)
 <br>[Diagrama de despliegue](http://thumbs.subefotos.com/5054520d0fa8d9c5547cf8e22bdd770eo.jpg)
 
+<br>
+###Casos de uso Detallados[Detalle de casos de uso](https://drive.google.com/drive/folders/0BxIUAU9PiENtdGt1MTE5cUxhRFU)
+<br>
