@@ -22,3 +22,8 @@
 ###Casos de uso Detallados
 [Ver casos de uso detallados en este link](https://drive.google.com/drive/folders/0BxIUAU9PiENtdGt1MTE5cUxhRFU)
 <br>
+
+<br>
+###Componentes de CU (kernel/opcional)
+![](http://thumbs.subefotos.com/1d4269ab659a0eec19361cefe4ebf72ao.jpg) 
+![](http://thumbs.subefotos.com/569277f783f35b82dff3540e2e08fcaao.jpg)
