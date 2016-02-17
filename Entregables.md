@@ -20,5 +20,5 @@
 
 <br>
 ###Casos de uso Detallados
-[Ver en este link](https://drive.google.com/drive/folders/0BxIUAU9PiENtdGt1MTE5cUxhRFU)
+[Ver casos de uso detallados en este link](https://drive.google.com/drive/folders/0BxIUAU9PiENtdGt1MTE5cUxhRFU)
 <br>
