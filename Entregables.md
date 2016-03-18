@@ -27,7 +27,7 @@
 ###Componentes de CU (kernel/opcional)
 ![](http://fotos.subefotos.com/0b1323c93b83b9637dacb632edef5b04o.png) 
 <br>
-![](http://fotos.subefotos.com/1d4269ab659a0eec19361cefe4ebf72ao.png)
+![](http://fotos.subefotos.com/67e9cdcf8cc2fed2dc63114d6bb56b22o.png)
 <br>
 ![](http://fotos.subefotos.com/6e52f24a4f317ffe3ef391df9dde4ddco.png)
 <br>
