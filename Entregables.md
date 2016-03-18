@@ -31,8 +31,6 @@
 <br>
 ![](http://fotos.subefotos.com/4acd85fb8b508e127dd2e2a367d73c42o.png)
 <br>
-![](http://fotos.subefotos.com/b1293ec322ca914f8fbe4656fd37bda0o.png)
-<br>
 ![](http://fotos.subefotos.com/f7dcf0a911243e89944b52bcb453da6do.png)
 <br>
 ![](http://fotos.subefotos.com/462c5a706e27c01d4cd45efecf2a2db5o.png)
