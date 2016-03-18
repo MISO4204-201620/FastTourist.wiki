@@ -37,7 +37,7 @@
 <br>
 ![](http://fotos.subefotos.com/c2bdcaa79da00aa464ce716fdaeb225co.png)
 <br>
-![](http://fotos.subefotos.com/93bc9ef7fd89319c5bdcfce59886f274o.png)
+![](http://fotos.subefotos.com/b91158f40bace0d4c60c254d7e2c870bo.png)
 <br>
 
 ### Matriz de susbsistemas
