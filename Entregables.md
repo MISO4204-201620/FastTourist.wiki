@@ -17,8 +17,6 @@
 
 ### Diagrama de casos de uso:
 ![Diagrama de casos de uso](http://fotos.subefotos.com/891d0ae8386001a94fc4bd7f64d96ea5o.png)
-<br>[Diagrama de casos de uso](http://fotos.subefotos.com/891d0ae8386001a94fc4bd7f64d96ea5o.png)
-
 <br>
 ###Casos de uso Detallados
 [Ver casos de uso detallados en este link](https://drive.google.com/drive/folders/0BxIUAU9PiENtdGt1MTE5cUxhRFU)
