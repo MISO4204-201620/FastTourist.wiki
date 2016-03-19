@@ -39,6 +39,7 @@
 <br>
 ![](http://fotos.subefotos.com/b91158f40bace0d4c60c254d7e2c870bo.png)
 <br>
+![](http://fotos.subefotos.com/820f7b9713108bbd4afcb231bfb4c878o.png)
 
 ### Matriz de susbsistemas
 [Ver aquí Matriz de subsistemas](https://docs.google.com/spreadsheets/d/1oOpECWQxSj_Qzwm80v8NkKN9yiHaIWYKhQ6xnM0ECS8/edit#gid=0)
