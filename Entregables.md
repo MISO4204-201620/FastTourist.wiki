@@ -5,7 +5,7 @@
 
 ###Diagrama de componentes
 <br>
- ![Diagrama de componentes](http://thumbs.subefotos.com/6ff073df422cb849d760928d44cae2b6o.jpg)
+ ![Diagrama de componentes](http://fotos.subefotos.com/e2193f07a99bcd2f7059a9691cf5f990o.png)
 
 <br>
 ###Diagrama de despliegue
