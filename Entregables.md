@@ -5,7 +5,7 @@
 <br>[Diagrama de clases del proyecto](http://subefotos.com/ver/?c6bfd4f1c9864af879fc824b29ccd467o.png)
 
 ### Diagrama de casos de uso:
-![Diagrama de casos de uso](http://thumbs.subefotos.com/f50add2fdaf531fb2134eff613715e43o.jpg)
+![Diagrama de casos de uso](http://fotos.subefotos.com/891d0ae8386001a94fc4bd7f64d96ea5o.png)
 <br>[Diagrama de casos de uso](http://thumbs.subefotos.com/f50add2fdaf531fb2134eff613715e43o.jpg)
 ###Diagrama de componentes
 <br>
