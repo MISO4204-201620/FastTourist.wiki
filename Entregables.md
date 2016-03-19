@@ -2,17 +2,15 @@
 
 ### Diagrama de clases:
 ![Diagrama de clases](http://thumbs.subefotos.com/c6bfd4f1c9864af879fc824b29ccd467o.jpg)
-<br>[Diagrama de clases del proyecto](http://subefotos.com/ver/?c6bfd4f1c9864af879fc824b29ccd467o.png)
 
 ###Diagrama de componentes
 <br>
  ![Diagrama de componentes](http://thumbs.subefotos.com/6ff073df422cb849d760928d44cae2b6o.jpg)
-<br>[Diagrama de componentes](http://thumbs.subefotos.com/6ff073df422cb849d760928d44cae2b6o.jpg)
 
 <br>
 ###Diagrama de despliegue
 <br>
-![Diagrama de despliegue](http://fotos.subefotos.com/8f76d61e1210828d758dff5655896b06o.png)
+![Diagrama de despliegue](http://fotos.subefotos.com/1a829d0c12e3f443c840c29004fa5cdbo.png)
 
 ### Diagrama de casos de uso
 ![Diagrama de casos de uso](http://fotos.subefotos.com/891d0ae8386001a94fc4bd7f64d96ea5o.png)
