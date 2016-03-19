@@ -15,7 +15,7 @@
 ![Diagrama de despliegue](http://thumbs.subefotos.com/5054520d0fa8d9c5547cf8e22bdd770eo.jpg)
 <br>[Diagrama de despliegue](http://thumbs.subefotos.com/5054520d0fa8d9c5547cf8e22bdd770eo.jpg)
 
-### Diagrama de casos de uso:
+### Diagrama de casos de uso
 ![Diagrama de casos de uso](http://fotos.subefotos.com/891d0ae8386001a94fc4bd7f64d96ea5o.png)
 <br>
 ###Casos de uso Detallados
