@@ -1,5 +1,8 @@
 # **Sección de entregables.**
 
+### Presentacion de Linea de productos
+(https://docs.google.com/presentation/d/1f5byPxfYKxYRfVp6NWQMmneHULHuU41OZxOUwAdBQ5Y/edit?usp=sharing)
+
 ### Diagrama de clases:
 ![Diagrama de clases](http://fotos.subefotos.com/94ac36bf7a9078205f28a8c30e30379fo.png)
 
