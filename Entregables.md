@@ -1,7 +1,7 @@
 # **Sección de entregables.**
 
 ### Diagrama de clases:
-![Diagrama de clases](http://thumbs.subefotos.com/c6bfd4f1c9864af879fc824b29ccd467o.jpg)
+![Diagrama de clases](http://fotos.subefotos.com/94ac36bf7a9078205f28a8c30e30379fo.png)
 
 ###Diagrama de componentes
 <br>
