@@ -5,14 +5,14 @@
 ## Análisis de variabilidad
 
 #### Cantidad de features: 
-37
+49
 #### Cantidad de restricciones: 
 6
 #### Configuraciones validas: 
-4320
+54000
 #### Core Features:
-[Marketplace, Consult_Info_Serv, Config_Sitio, Admin_Proveedor, Comprar_Servicios, Respond_Preg, Buscar_Servicios, Solicit_Baja, Actualiz_Proveedor, Admin_Servicios, Admin_Catalogo, Config_Categoria, Autenticar, Regist_Cliente, Eliminar_Proveedor, Comprar_Serv, Public_Serv_Indiv, Busq_Serv, Envio_Correo, Comunicacion, Admin_Sistema, Regist_Proveedor, Registro]
+[EliminarServicio, EliminarProveedor, PublicarServicios, ConsultarTransaccionesyVentas, ModuloBusquedas, BuscarServicios, RegistrarCliente, RegistrarProveedor, ConfigurarCategoria, ActualizarProveedor, ModuloAdministracionDeServicios, AgregarCarrito, RegistroLocal, SolicitarBaja, RealizarPreguntas, PublicarPaquetes, CrearSevicio, Marketplace, ModuloRegistro, ModuloComunicacion, VerPreguntas, ModuloAdministracionDeProveedores, ResponderPreguntas, ModuloCompras, AutenticacionLocal, EditarServicio, Autenticar, ComprarServicio, ArmarPaquete, ConsultarServicio, EliminarPaquete, EditarPaquete]
 #### Dead Features: 
 0
 #### Factor de variabilidad: 
-N° Productos / 2^n = 4320 / 2^26 = 0,000064373016357421875
+N° Productos / 2^n = 54000 / 2^34 = 0,000003143213689327239990234375
