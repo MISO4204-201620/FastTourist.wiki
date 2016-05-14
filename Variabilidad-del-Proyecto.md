@@ -1,6 +1,6 @@
 ##Diagrama de Variabilidad
 
-![](http://fotos.subefotos.com/502b1b550d802cbc54aafff2052afa49o.png)
+![](http://fotos.subefotos.com/c00d811f8b608edf5e89231f6ada387do.png)
 
 ## Análisis de variabilidad
 
